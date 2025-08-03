@@ -20,6 +20,8 @@ class Validators {
     return null;
   }
 
+
+
   static String? validatePassword(String? value) {
     if (value == null || value.trim().isEmpty) {
       return 'Password is required';
